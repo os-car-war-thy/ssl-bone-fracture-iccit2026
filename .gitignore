@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Data and model weights (download separately; never commit)
+data/
+Orginal/
+*.npy
+*.npz
+*.pt
+*.pth
+*.safetensors
+logs/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,57 @@
+{
+  "external_root": "/kaggle/input/datasets/oishekarmakar/human-bone-c17/Human Bone Fracture C17 Dataset",
+  "mapping": [
+    [
+      "comminut",
+      0
+    ],
+    [
+      "transverse",
+      1
+    ],
+    [
+      "oblique",
+      1
+    ],
+    [
+      "spiral",
+      1
+    ]
+  ],
+  "matched": 518,
+  "unreadable": 0,
+  "hamming_threshold": 6,
+  "min_inliers": 20,
+  "topk": 20,
+  "overlap_with_primary_removed": 27,
+  "overlap_found_by_phash": 20,
+  "overlap_found_by_verification_only": 7,
+  "conflicting_label_groups_removed": 14,
+  "within_external_duplicates_removed": 138,
+  "final": 302,
+  "final_per_class": {
+    "Simple Bone Fracture": 206,
+    "Comminuted Bone Fracture": 96
+  },
+  "final_per_folder": {
+    "Comminuted fracture": 96,
+    "Oblique fracture": 90,
+    "Spiral Fracture": 83,
+    "Transverse fracture": 33
+  },
+  "excluded_folders": {
+    "Avulsion fracture": 136,
+    "Closed(simple) fracture": 112,
+    "Compression-Crush fracture": 147,
+    "Fracture Dislocation": 157,
+    "Greenstick fracture": 132,
+    "Hairline Fracture": 132,
+    "Impacted fracture": 159,
+    "Intra-articular fracture": 101,
+    "Longitudinal fracture": 123,
+    "Open(compound) fracture": 86,
+    "Pathological fracture": 127,
+    "Segmental fracture": 74,
+    "Stress fracture": 145
+  }
+}

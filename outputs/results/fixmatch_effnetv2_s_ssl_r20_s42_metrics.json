@@ -1,0 +1,47 @@
+{
+  "method": "fixmatch",
+  "backbone": "effnetv2_s",
+  "mode": "ssl",
+  "seed": 42,
+  "label_ratio": 0.2,
+  "freeze": 5,
+  "epochs": 50,
+  "batch": 16,
+  "steps_per_epoch": 91,
+  "weights": "torchvision IMAGENET1K_V1",
+  "amp": true,
+  "n_labeled": 416,
+  "n_unlabeled": 1460,
+  "n_external": 302,
+  "best_val_acc": 0.748898678414097,
+  "minutes": 21.7,
+  "gpu": "Tesla T4",
+  "run_name": "fixmatch_effnetv2_s_ssl_r20_s42",
+  "val": {
+    "accuracy": 0.748898678414097,
+    "precision_macro": 0.7489132122341251,
+    "recall_macro": 0.7489132122341251,
+    "f1_macro": 0.748898678414097,
+    "recall_comminuted": 0.7456140350877193,
+    "recall_simple": 0.7522123893805309,
+    "auc": 0.7832246545567458
+  },
+  "test": {
+    "accuracy": 0.697508896797153,
+    "precision_macro": 0.6974610625133348,
+    "recall_macro": 0.689031862745098,
+    "f1_macro": 0.6899058747160014,
+    "recall_comminuted": 0.59375,
+    "recall_simple": 0.7843137254901961,
+    "auc": 0.8078533496732025
+  },
+  "external": {
+    "accuracy": 0.3509933774834437,
+    "precision_macro": 0.45669157608695654,
+    "recall_macro": 0.47421116504854366,
+    "f1_macro": 0.3327020202020202,
+    "recall_comminuted": 0.8125,
+    "recall_simple": 0.13592233009708737,
+    "auc": 0.5661913430420713
+  }
+}

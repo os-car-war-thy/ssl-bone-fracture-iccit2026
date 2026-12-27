@@ -1,0 +1,47 @@
+{
+  "low": 8,
+  "strict": 10,
+  "min_inliers": 20,
+  "topk": 20,
+  "cross_group_candidates": 35359,
+  "cross_group_pairs_by_band": {
+    "15-19": 43,
+    "12-14": 76,
+    "10-11": 108,
+    "8-9": 289
+  },
+  "cross_group_pairs_at_or_above_min_inliers": 0,
+  "per_seed": {
+    "7": {
+      "test_with_weak_match_in_train": "30/278",
+      "val_with_weak_match_in_train": "19/266",
+      "test_groups": 36
+    },
+    "42": {
+      "test_with_weak_match_in_train": "25/281",
+      "val_with_weak_match_in_train": "22/227",
+      "test_groups": 37
+    },
+    "2026": {
+      "test_with_weak_match_in_train": "25/247",
+      "val_with_weak_match_in_train": "36/230",
+      "test_groups": 36
+    }
+  },
+  "cross_label_links": 122,
+  "external": {
+    "n": 302,
+    "weak_match_ge_strict": 17,
+    "by_band": {
+      "15-19": 2,
+      "12-14": 5,
+      "10-11": 10,
+      "8-9": 14
+    },
+    "at_or_above_min_inliers": 0,
+    "strict_per_class": {
+      "Simple Bone Fracture": 197,
+      "Comminuted Bone Fracture": 88
+    }
+  }
+}

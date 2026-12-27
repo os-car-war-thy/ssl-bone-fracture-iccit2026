@@ -1,0 +1,47 @@
+{
+  "method": "fixmatch",
+  "backbone": "vit_b16",
+  "mode": "ssl",
+  "seed": 2026,
+  "label_ratio": 0.2,
+  "freeze": 5,
+  "epochs": 50,
+  "batch": 16,
+  "steps_per_epoch": 91,
+  "weights": "vit_base_patch16_224.orig_in21k_ft_in1k",
+  "amp": true,
+  "n_labeled": 451,
+  "n_unlabeled": 1456,
+  "n_external": 302,
+  "best_val_acc": 0.782608695652174,
+  "minutes": 25.1,
+  "gpu": "Tesla T4",
+  "run_name": "fixmatch_vit_b16_ssl_r20_s2026",
+  "val": {
+    "accuracy": 0.782608695652174,
+    "precision_macro": 0.7830086580086579,
+    "recall_macro": 0.7785301278149726,
+    "f1_macro": 0.7797947303921569,
+    "recall_comminuted": 0.8306451612903226,
+    "recall_simple": 0.7264150943396226,
+    "auc": 0.8443015824710896
+  },
+  "test": {
+    "accuracy": 0.7004048582995951,
+    "precision_macro": 0.6986858573216521,
+    "recall_macro": 0.6896151293961513,
+    "f1_macro": 0.6910412440838405,
+    "recall_comminuted": 0.5909090909090909,
+    "recall_simple": 0.7883211678832117,
+    "auc": 0.7814200398142004
+  },
+  "external": {
+    "accuracy": 0.4139072847682119,
+    "precision_macro": 0.5074596182085169,
+    "recall_macro": 0.506421925566343,
+    "f1_macro": 0.41105957273338256,
+    "recall_comminuted": 0.7604166666666666,
+    "recall_simple": 0.2524271844660194,
+    "auc": 0.535598705501618
+  }
+}

@@ -1,0 +1,228 @@
+rel_path,y_true,y_pred,p_comminuted,p_simple
+Comminuted Bone Fracture/1000_Comminuted Bone Fracture.jpg,0,1,0.018876389,0.9811236
+Comminuted Bone Fracture/1244_Comminuted Bone Fracture.jpg,0,1,0.009293464,0.9907065
+Comminuted Bone Fracture/1245_Comminuted Bone Fracture.jpg,0,1,0.28479928,0.7152007
+Comminuted Bone Fracture/1254_Comminuted Bone Fracture.jpg,0,0,0.6680949,0.33190513
+Comminuted Bone Fracture/1271_Comminuted Bone Fracture.jpg,0,0,0.8821094,0.11789059
+Comminuted Bone Fracture/1276_Comminuted Bone Fracture.jpg,0,0,0.91576093,0.084239036
+Comminuted Bone Fracture/1283_Comminuted Bone Fracture.jpg,0,0,0.9895182,0.010481769
+Comminuted Bone Fracture/1303_Comminuted Bone Fracture.jpg,0,0,0.7506366,0.2493634
+Comminuted Bone Fracture/1316_Comminuted Bone Fracture.jpg,0,1,0.00097609696,0.9990239
+Comminuted Bone Fracture/1318_Comminuted Bone Fracture.jpg,0,1,0.0047089383,0.9952911
+Comminuted Bone Fracture/1340_Comminuted Bone Fracture.jpg,0,0,0.97724116,0.022758838
+Comminuted Bone Fracture/1360_Comminuted Bone Fracture.jpg,0,0,0.99654096,0.0034589595
+Comminuted Bone Fracture/1363_Comminuted Bone Fracture.jpg,0,1,0.00067504396,0.9993249
+Comminuted Bone Fracture/1370_Comminuted Bone Fracture.jpg,0,0,0.88587946,0.11412053
+Comminuted Bone Fracture/1378_Comminuted Bone Fracture.jpg,0,1,0.027281376,0.97271866
+Comminuted Bone Fracture/1379_Comminuted Bone Fracture.jpg,0,1,0.017221231,0.9827787
+Comminuted Bone Fracture/1383_Comminuted Bone Fracture.jpg,0,0,0.94028383,0.05971617
+Comminuted Bone Fracture/1386_Comminuted Bone Fracture.jpg,0,0,0.55350065,0.44649938
+Comminuted Bone Fracture/1390_Comminuted Bone Fracture.jpg,0,0,0.9982874,0.0017126603
+Comminuted Bone Fracture/1406_Comminuted Bone Fracture.jpg,0,1,5.6485384e-05,0.9999435
+Comminuted Bone Fracture/1431_Comminuted Bone Fracture.jpg,0,0,0.9991922,0.0008078323
+Comminuted Bone Fracture/1434_Comminuted Bone Fracture.jpg,0,0,0.99783033,0.002169613
+Comminuted Bone Fracture/1441_Comminuted Bone Fracture.jpg,0,0,0.8703239,0.12967609
+Comminuted Bone Fracture/1445_Comminuted Bone Fracture.jpg,0,0,0.97729945,0.022700552
+Comminuted Bone Fracture/1465_Comminuted Bone Fracture.jpg,0,0,0.9718778,0.028122189
+Comminuted Bone Fracture/1478_Comminuted Bone Fracture.jpg,0,1,0.06492231,0.93507767
+Comminuted Bone Fracture/1479_Comminuted Bone Fracture.jpg,0,0,0.51749927,0.48250073
+Comminuted Bone Fracture/182_Comminuted Bone Fracture.jpg,0,1,0.0016052854,0.99839467
+Comminuted Bone Fracture/185_Comminuted Bone Fracture.jpg,0,1,0.029903967,0.97009605
+Comminuted Bone Fracture/20241104_151553.jpg,0,1,0.011062985,0.988937
+Comminuted Bone Fracture/20241104_154955.jpg,0,0,0.88474274,0.11525721
+Comminuted Bone Fracture/203_Comminuted Bone Fracture.jpg,0,0,0.7457661,0.25423387
+Comminuted Bone Fracture/208_Comminuted Bone Fracture.jpg,0,0,0.9953719,0.0046281144
+Comminuted Bone Fracture/221_Comminuted Bone Fracture.jpg,0,0,0.9031667,0.09683324
+Comminuted Bone Fracture/240_Comminuted Bone Fracture.jpg,0,1,0.04880439,0.9511956
+Comminuted Bone Fracture/246_Comminuted Bone Fracture.jpg,0,0,0.99999976,2.3679856e-07
+Comminuted Bone Fracture/264_Comminuted Bone Fracture.jpg,0,0,0.9987675,0.0012325776
+Comminuted Bone Fracture/274_Comminuted Bone Fracture.jpg,0,1,0.00029866182,0.9997013
+Comminuted Bone Fracture/300_Comminuted Bone Fracture.jpg,0,0,0.9995927,0.00040730377
+Comminuted Bone Fracture/314_Comminuted Bone Fracture.jpg,0,1,0.008392867,0.9916072
+Comminuted Bone Fracture/324_Comminuted Bone Fracture.jpg,0,0,0.683551,0.31644896
+Comminuted Bone Fracture/329_Comminuted Bone Fracture.jpg,0,1,0.0016465174,0.9983535
+Comminuted Bone Fracture/333_Comminuted Bone Fracture.jpg,0,1,9.645286e-05,0.99990356
+Comminuted Bone Fracture/335_Comminuted Bone Fracture.jpg,0,1,0.0043747737,0.9956252
+Comminuted Bone Fracture/339_Comminuted Bone Fracture.jpg,0,0,0.9904186,0.009581347
+Comminuted Bone Fracture/349_Comminuted Bone Fracture.jpg,0,0,0.95094866,0.049051393
+Comminuted Bone Fracture/354_Comminuted Bone Fracture.jpg,0,0,0.99783427,0.002165729
+Comminuted Bone Fracture/360_Comminuted Bone Fracture.jpg,0,1,0.014824948,0.9851751
+Comminuted Bone Fracture/365_Comminuted Bone Fracture.jpg,0,1,0.0048001576,0.9951998
+Comminuted Bone Fracture/376_Comminuted Bone Fracture.jpg,0,1,0.039119985,0.96088
+Comminuted Bone Fracture/399_Comminuted Bone Fracture.jpg,0,0,0.9826096,0.017390424
+Comminuted Bone Fracture/402_Comminuted Bone Fracture.jpg,0,1,0.00014099949,0.999859
+Comminuted Bone Fracture/405_Comminuted Bone Fracture.jpg,0,0,0.5401033,0.45989665
+Comminuted Bone Fracture/427_Comminuted Bone Fracture.jpg,0,0,0.99997723,2.2776005e-05
+Comminuted Bone Fracture/429_Comminuted Bone Fracture.jpg,0,1,0.0003349367,0.999665
+Comminuted Bone Fracture/432_Comminuted Bone Fracture.jpg,0,0,0.9763623,0.023637723
+Comminuted Bone Fracture/448_Comminuted Bone Fracture.jpg,0,0,0.9995664,0.0004335808
+Comminuted Bone Fracture/455_Comminuted Bone Fracture.jpg,0,1,0.05504719,0.94495285
+Comminuted Bone Fracture/460_Comminuted Bone Fracture.jpg,0,1,0.004569498,0.99543047
+Comminuted Bone Fracture/496_Comminuted Bone Fracture.jpg,0,0,0.9715726,0.02842739
+Comminuted Bone Fracture/602_Comminuted Bone Fracture.jpg,0,0,0.92403513,0.07596492
+Comminuted Bone Fracture/603_Comminuted Bone Fracture.jpg,0,0,0.75377846,0.24622156
+Comminuted Bone Fracture/612_Comminuted Bone Fracture.jpg,0,0,0.90787244,0.09212752
+Comminuted Bone Fracture/613_Comminuted Bone Fracture.jpg,0,0,0.85913175,0.14086828
+Comminuted Bone Fracture/617_Comminuted Bone Fracture.jpg,0,1,0.0005135106,0.99948645
+Comminuted Bone Fracture/620_Comminuted Bone Fracture.jpg,0,0,0.99923646,0.0007635149
+Comminuted Bone Fracture/622_Comminuted Bone Fracture.jpg,0,0,0.99927014,0.0007298663
+Comminuted Bone Fracture/671_Comminuted Bone Fracture.jpg,0,0,0.99995685,4.3166914e-05
+Comminuted Bone Fracture/676_Comminuted Bone Fracture.jpg,0,1,2.7156619e-05,0.9999728
+Comminuted Bone Fracture/678_Comminuted Bone Fracture.jpg,0,1,0.034891866,0.96510816
+Comminuted Bone Fracture/682_Comminuted Bone Fracture.jpg,0,0,0.6203429,0.3796571
+Comminuted Bone Fracture/705_Comminuted Bone Fracture.jpg,0,0,0.9587827,0.041217305
+Comminuted Bone Fracture/716_Comminuted Bone Fracture.jpg,0,0,0.99603707,0.003962955
+Comminuted Bone Fracture/717_Comminuted Bone Fracture.jpg,0,1,0.24499062,0.75500935
+Comminuted Bone Fracture/725_Comminuted Bone Fracture.jpg,0,0,0.9926635,0.007336493
+Comminuted Bone Fracture/751_Comminuted Bone Fracture.jpg,0,1,0.4656925,0.5343075
+Comminuted Bone Fracture/760_Comminuted Bone Fracture.jpg,0,0,0.99999917,7.9615705e-07
+Comminuted Bone Fracture/762_Comminuted Bone Fracture.jpg,0,0,0.5849802,0.41501984
+Comminuted Bone Fracture/765_Comminuted Bone Fracture.jpg,0,1,0.0008550586,0.9991449
+Comminuted Bone Fracture/782_Comminuted Bone Fracture.jpg,0,0,0.9911534,0.008846654
+Comminuted Bone Fracture/796_Comminuted Bone Fracture.jpg,0,0,0.9999497,5.025301e-05
+Comminuted Bone Fracture/807_Comminuted Bone Fracture.jpg,0,0,0.99643135,0.003568565
+Comminuted Bone Fracture/809_Comminuted Bone Fracture.jpg,0,0,0.99964154,0.00035843218
+Comminuted Bone Fracture/812_Comminuted Bone Fracture.jpg,0,1,8.520354e-06,0.99999154
+Comminuted Bone Fracture/817_Comminuted Bone Fracture.jpg,0,1,0.2141031,0.78589684
+Comminuted Bone Fracture/823_Comminuted Bone Fracture.jpg,0,1,5.715118e-05,0.9999429
+Comminuted Bone Fracture/831_Comminuted Bone Fracture.jpg,0,0,0.9999999,7.589107e-08
+Comminuted Bone Fracture/832_Comminuted Bone Fracture.jpg,0,1,0.44944203,0.5505579
+Comminuted Bone Fracture/848_Comminuted Bone Fracture.jpg,0,0,0.69827,0.30172995
+Comminuted Bone Fracture/853_Comminuted Bone Fracture.jpg,0,1,0.12818086,0.87181914
+Comminuted Bone Fracture/862_Comminuted Bone Fracture.jpg,0,1,0.25456625,0.74543375
+Comminuted Bone Fracture/874_Comminuted Bone Fracture.jpg,0,0,0.99999034,9.600716e-06
+Comminuted Bone Fracture/909_Comminuted Bone Fracture.jpg,0,1,0.24597532,0.75402474
+Comminuted Bone Fracture/912_Comminuted Bone Fracture.jpg,0,0,0.78425616,0.2157438
+Comminuted Bone Fracture/942_Comminuted Bone Fracture.jpg,0,0,0.9647848,0.035215184
+Comminuted Bone Fracture/951_Comminuted Bone Fracture.jpg,0,1,0.3069106,0.6930894
+Comminuted Bone Fracture/956_Comminuted Bone Fracture.jpg,0,0,0.9631875,0.03681247
+Comminuted Bone Fracture/957_Comminuted Bone Fracture.jpg,0,0,0.9939645,0.006035505
+Comminuted Bone Fracture/963_Comminuted Bone Fracture.jpg,0,0,0.99988246,0.000117496165
+Comminuted Bone Fracture/967_Comminuted Bone Fracture.jpg,0,0,0.5288945,0.47110555
+Comminuted Bone Fracture/978_Comminuted Bone Fracture.jpg,0,0,0.993254,0.0067460216
+Comminuted Bone Fracture/989_Comminuted Bone Fracture.jpg,0,0,0.9644657,0.03553427
+Comminuted Bone Fracture/995_Comminuted Bone Fracture.jpg,0,0,0.7203448,0.2796552
+Comminuted Bone Fracture/IMG-20241102-WA0029.jpg,0,0,0.8514653,0.14853472
+Comminuted Bone Fracture/IMG-20241102-WA0030.jpg,0,1,0.1392234,0.8607766
+Comminuted Bone Fracture/IMG-20241105-WA0009.jpg,0,0,0.96122956,0.038770407
+Comminuted Bone Fracture/IMG-20241105-WA0016.jpg,0,0,0.80815583,0.19184421
+Comminuted Bone Fracture/IMG-20241105-WA0033.jpg,0,0,0.76606053,0.23393948
+Comminuted Bone Fracture/IMG-20241105-WA0052.jpg,0,0,0.9994591,0.00054093706
+Comminuted Bone Fracture/IMG-20241105-WA0056.jpg,0,0,0.93158084,0.06841916
+Comminuted Bone Fracture/IMG_20241102_221920_420.jpg,0,0,0.6586113,0.34138873
+Comminuted Bone Fracture/IMG_20241102_222013_679.jpg,0,1,0.000645202,0.9993548
+Comminuted Bone Fracture/IMG_20241102_222042_558.jpg,0,0,0.81479543,0.18520463
+Comminuted Bone Fracture/IMG_20241102_222048_368.jpg,0,1,0.0013134305,0.9986866
+Simple Bone Fracture/1216_Simple Bone Fracture.jpg,1,1,0.011757624,0.9882423
+Simple Bone Fracture/1229_Simple Bone Fracture.jpg,1,0,0.80090517,0.19909483
+Simple Bone Fracture/1235_Simple Bone Fracture.jpg,1,1,0.23426132,0.76573867
+Simple Bone Fracture/1237_Simple Bone Fracture.jpg,1,1,2.8474725e-09,1.0
+Simple Bone Fracture/1242_Simple Bone Fracture.jpg,1,1,0.014078737,0.9859213
+Simple Bone Fracture/1244_Simple Bone Fracture.jpg,1,1,0.00025017865,0.99974984
+Simple Bone Fracture/1255_Simple Bone Fracture.jpg,1,1,0.34571904,0.65428096
+Simple Bone Fracture/1267_Simple Bone Fracture.jpg,1,1,0.10348183,0.8965181
+Simple Bone Fracture/1268_Simple Bone Fracture.jpg,1,1,0.003797875,0.9962022
+Simple Bone Fracture/1274_Simple Bone Fracture.jpg,1,1,0.013416606,0.9865834
+Simple Bone Fracture/1280_Simple Bone Fracture.jpg,1,1,1.7619912e-07,0.9999999
+Simple Bone Fracture/1285_Simple Bone Fracture.jpg,1,0,0.52162194,0.47837812
+Simple Bone Fracture/1289_Simple Bone Fracture.jpg,1,1,0.00054181553,0.99945813
+Simple Bone Fracture/1290_Simple Bone Fracture.jpg,1,1,2.6708238e-05,0.9999733
+Simple Bone Fracture/1324_Simple Bone Fracture.jpg,1,1,0.19061635,0.8093837
+Simple Bone Fracture/1341_Simple Bone Fracture.jpg,1,0,0.9043589,0.09564113
+Simple Bone Fracture/1342_Simple Bone Fracture.jpg,1,1,1.4825193e-06,0.99999857
+Simple Bone Fracture/1349_Simple Bone Fracture.jpg,1,1,0.17166553,0.8283345
+Simple Bone Fracture/1376_Simple Bone Fracture.jpg,1,1,0.00030176033,0.9996983
+Simple Bone Fracture/1382_Simple Bone Fracture.jpg,1,1,0.052627806,0.94737214
+Simple Bone Fracture/1387_Simple Bone Fracture.jpg,1,1,4.2659507e-05,0.9999573
+Simple Bone Fracture/1397_Simple Bone Fracture.jpg,1,1,0.1757479,0.82425207
+Simple Bone Fracture/1406_Simple Bone Fracture.jpg,1,0,0.8270214,0.17297861
+Simple Bone Fracture/1418_Simple Bone Fracture.jpg,1,0,0.77953005,0.22046994
+Simple Bone Fracture/1422_Simple Bone Fracture.jpg,1,1,0.33115575,0.6688443
+Simple Bone Fracture/1428_Simple Bone Fracture.jpg,1,1,0.00050945894,0.9994905
+Simple Bone Fracture/1436_Simple Bone Fracture.jpg,1,1,0.00046922153,0.9995308
+Simple Bone Fracture/1439_Simple Bone Fracture.jpg,1,0,0.7493144,0.25068554
+Simple Bone Fracture/1453_Simple Bone Fracture.jpg,1,1,0.00015348496,0.99984646
+Simple Bone Fracture/1454_Simple Bone Fracture.jpg,1,1,0.38484082,0.61515915
+Simple Bone Fracture/1461_Simple Bone Fracture.jpg,1,1,0.016869616,0.98313034
+Simple Bone Fracture/1488_Simple Bone Fracture.jpg,1,1,1.0243762e-05,0.99998975
+Simple Bone Fracture/173_Simple Bone Fracture.jpg,1,1,0.40219188,0.5978081
+Simple Bone Fracture/191_Simple Bone Fracture.jpg,1,1,0.04841507,0.9515849
+Simple Bone Fracture/20241104_145349.jpg,1,1,0.23728271,0.7627173
+Simple Bone Fracture/20241104_145513.jpg,1,1,0.23150057,0.76849943
+Simple Bone Fracture/20241104_154312.jpg,1,0,0.9737961,0.026203917
+Simple Bone Fracture/209_Simple Bone Fracture.jpg,1,1,0.00032325063,0.9996768
+Simple Bone Fracture/234_Simple Bone Fracture.jpg,1,1,0.25905287,0.7409471
+Simple Bone Fracture/258_Simple Bone Fracture.jpg,1,1,0.002735382,0.9972646
+Simple Bone Fracture/270_Simple Bone Fracture.jpg,1,1,0.08460053,0.91539943
+Simple Bone Fracture/308_Simple Bone Fracture.jpg,1,1,0.05590606,0.94409394
+Simple Bone Fracture/311_Simple Bone Fracture.jpg,1,0,0.9922794,0.0077206455
+Simple Bone Fracture/321_Simple Bone Fracture.jpg,1,1,0.009390735,0.9906093
+Simple Bone Fracture/322_Simple Bone Fracture.jpg,1,1,0.0046975203,0.99530244
+Simple Bone Fracture/329_Simple Bone Fracture.jpg,1,1,0.0038325924,0.99616736
+Simple Bone Fracture/335_Simple Bone Fracture.jpg,1,0,0.91672164,0.08327838
+Simple Bone Fracture/339_Simple Bone Fracture.jpg,1,0,0.9922855,0.007714521
+Simple Bone Fracture/356_Simple Bone Fracture.jpg,1,0,0.97571915,0.024280818
+Simple Bone Fracture/361_Simple Bone Fracture.jpg,1,1,0.006867868,0.9931322
+Simple Bone Fracture/364_Simple Bone Fracture.jpg,1,1,0.0022281585,0.9977718
+Simple Bone Fracture/385_Simple Bone Fracture.jpg,1,1,0.21952134,0.78047866
+Simple Bone Fracture/392_Simple Bone Fracture.jpg,1,0,0.8355911,0.16440895
+Simple Bone Fracture/395_Simple Bone Fracture.jpg,1,0,0.92832804,0.07167191
+Simple Bone Fracture/413_Simple Bone Fracture.jpg,1,1,0.0023925276,0.99760747
+Simple Bone Fracture/417_Simple Bone Fracture.jpg,1,1,0.009927223,0.9900727
+Simple Bone Fracture/463_Simple Bone Fracture.jpg,1,1,0.00024579285,0.99975425
+Simple Bone Fracture/481_Simple Bone Fracture.jpg,1,1,1.0907314e-09,1.0
+Simple Bone Fracture/483_Simple Bone Fracture.jpg,1,0,0.90579486,0.09420508
+Simple Bone Fracture/577_Simple Bone Fracture.jpg,1,1,0.031829823,0.96817017
+Simple Bone Fracture/579_Simple Bone Fracture.jpg,1,1,0.0029979171,0.99700207
+Simple Bone Fracture/584_Simple Bone Fracture.jpg,1,1,0.39918637,0.6008136
+Simple Bone Fracture/590_Simple Bone Fracture.jpg,1,1,0.004409125,0.9955909
+Simple Bone Fracture/604_Simple Bone Fracture.jpg,1,1,0.00017360273,0.9998264
+Simple Bone Fracture/609_Simple Bone Fracture.jpg,1,1,0.0012856135,0.99871445
+Simple Bone Fracture/615_Simple Bone Fracture.jpg,1,0,0.9953491,0.0046508918
+Simple Bone Fracture/617_Simple Bone Fracture.jpg,1,1,0.18358864,0.8164114
+Simple Bone Fracture/621_Simple Bone Fracture.jpg,1,1,0.05770485,0.94229513
+Simple Bone Fracture/628_Simple Bone Fracture.jpg,1,1,0.003768488,0.9962315
+Simple Bone Fracture/631_Simple Bone Fracture.jpg,1,1,0.037172046,0.962828
+Simple Bone Fracture/683_Simple Bone Fracture.jpg,1,0,0.99934524,0.0006547113
+Simple Bone Fracture/691_Simple Bone Fracture.jpg,1,1,0.0145698115,0.9854301
+Simple Bone Fracture/713_Simple Bone Fracture.jpg,1,0,0.97296554,0.02703445
+Simple Bone Fracture/728_Simple Bone Fracture.jpg,1,0,0.89141536,0.10858467
+Simple Bone Fracture/732_Simple Bone Fracture.jpg,1,0,0.9867865,0.013213436
+Simple Bone Fracture/755_Simple Bone Fracture.jpg,1,1,0.06764435,0.93235564
+Simple Bone Fracture/756_Simple Bone Fracture.jpg,1,1,0.004174605,0.9958254
+Simple Bone Fracture/760_Simple Bone Fracture.jpg,1,1,4.750351e-05,0.99995244
+Simple Bone Fracture/780_Simple Bone Fracture.jpg,1,1,0.08463842,0.9153616
+Simple Bone Fracture/786_Simple Bone Fracture.jpg,1,1,0.036102936,0.96389705
+Simple Bone Fracture/789_Simple Bone Fracture.jpg,1,1,0.051574446,0.9484256
+Simple Bone Fracture/795_Simple Bone Fracture.jpg,1,1,0.0073014814,0.9926985
+Simple Bone Fracture/800_Simple Bone Fracture.jpg,1,1,0.00089828426,0.99910176
+Simple Bone Fracture/806_Simple Bone Fracture.jpg,1,1,0.0075333454,0.9924666
+Simple Bone Fracture/815_Simple Bone Fracture.jpg,1,1,0.40897352,0.5910265
+Simple Bone Fracture/843_Simple Bone Fracture.jpg,1,1,0.104081795,0.89591825
+Simple Bone Fracture/844_Simple Bone Fracture.jpg,1,1,0.012280786,0.9877192
+Simple Bone Fracture/856_Simple Bone Fracture.jpg,1,1,0.10828016,0.8917198
+Simple Bone Fracture/893_Simple Bone Fracture.jpg,1,1,0.00644787,0.9935521
+Simple Bone Fracture/899_Simple Bone Fracture.jpg,1,1,0.011966071,0.98803395
+Simple Bone Fracture/901_Simple Bone Fracture.jpg,1,1,0.00011574406,0.99988425
+Simple Bone Fracture/910_Simple Bone Fracture.jpg,1,1,0.260071,0.739929
+Simple Bone Fracture/914_Simple Bone Fracture.jpg,1,0,0.9726036,0.027396403
+Simple Bone Fracture/928_Simple Bone Fracture.jpg,1,0,0.9936326,0.006367398
+Simple Bone Fracture/935_Simple Bone Fracture.jpg,1,0,0.9467167,0.053283248
+Simple Bone Fracture/948_Simple Bone Fracture.jpg,1,0,0.63585734,0.36414263
+Simple Bone Fracture/951_Simple Bone Fracture.jpg,1,1,0.09456631,0.9054337
+Simple Bone Fracture/956_Simple Bone Fracture.jpg,1,1,0.0066943406,0.9933056
+Simple Bone Fracture/961_Simple Bone Fracture.jpg,1,1,0.027931914,0.9720681
+Simple Bone Fracture/964_Simple Bone Fracture.jpg,1,1,0.059130695,0.9408693
+Simple Bone Fracture/993_Simple Bone Fracture.jpg,1,0,0.75942606,0.240574
+Simple Bone Fracture/IMG_20241102_221953_925.jpg,1,1,0.015711753,0.9842882
+Simple Bone Fracture/IMG_20241102_222101_847.jpg,1,1,0.016408402,0.98359156
+Simple Bone Fracture/IMG_20241102_222113_315.jpg,1,1,0.00019657156,0.9998035
+Simple Bone Fracture/IMG_20241102_222121_972.jpg,1,0,0.90040165,0.09959833
+Simple Bone Fracture/IMG_20241102_222128_158.jpg,1,0,0.9924925,0.0075075673
+Simple Bone Fracture/IMG_20241102_222128_667.jpg,1,1,0.015105062,0.98489493
+Simple Bone Fracture/IMG_20241102_222140_198.jpg,1,1,2.2797692e-06,0.99999774
+Simple Bone Fracture/IMG_20241102_222140_452.jpg,1,1,3.033439e-05,0.9999697
+Simple Bone Fracture/IMG_20241102_222149_022.jpg,1,1,0.018633686,0.9813663
+Simple Bone Fracture/IMG_20241102_222217_636.jpg,1,1,2.4665562e-05,0.9999753
+Simple Bone Fracture/IMG_20241102_222217_992.jpg,1,0,0.96288776,0.037112266
+Simple Bone Fracture/IMG_20241102_222227_872.jpg,1,1,0.23601985,0.7639802

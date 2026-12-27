@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Semi-Supervised Bone Fracture Classification (ICCIT 2026) - code"
+authors:
+  - family-names: Hamid
+    given-names: Shayma Binte
+  - family-names: Bari
+    given-names: KM Fahim A
+  - family-names: Junayed
+    given-names: Radin
+  - family-names: Ali
+    given-names: Junaeid
+  - family-names: Sams
+    given-names: Fathhur Rahman
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "Semi-Supervised Learning Bone Fracture Classification by Leveraging Vision Transformer and CNN Backbones"
+  authors:
+    - family-names: Hamid
+      given-names: Shayma Binte
+    - family-names: Bari
+      given-names: KM Fahim A
+    - family-names: Junayed
+      given-names: Radin
+    - family-names: Ali
+      given-names: Junaeid
+    - family-names: Sams
+      given-names: Fathhur Rahman
+  collection-title: "2026 29th International Conference on Computer and Information Technology (ICCIT)"
+  conference:
+    name: "29th International Conference on Computer and Information Technology (ICCIT)"
+    city: "Cox's Bazar"
+    country: BD
+  year: 2026

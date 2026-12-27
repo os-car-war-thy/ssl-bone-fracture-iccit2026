@@ -1,0 +1,47 @@
+{
+  "method": "flexmatch",
+  "backbone": "effnetv2_s",
+  "mode": "sup_only",
+  "seed": 42,
+  "label_ratio": 0.2,
+  "freeze": 5,
+  "epochs": 50,
+  "batch": 16,
+  "steps_per_epoch": 91,
+  "weights": "torchvision IMAGENET1K_V1",
+  "amp": true,
+  "n_labeled": 416,
+  "n_unlabeled": 1460,
+  "n_external": 302,
+  "best_val_acc": 0.6916299559471366,
+  "minutes": 9.1,
+  "gpu": "Tesla T4",
+  "run_name": "flexmatch_effnetv2_s_sup_only_r20_s42",
+  "val": {
+    "accuracy": 0.6916299559471366,
+    "precision_macro": 0.695578231292517,
+    "recall_macro": 0.6919344822232573,
+    "f1_macro": 0.6902775612038048,
+    "recall_comminuted": 0.6228070175438597,
+    "recall_simple": 0.7610619469026548,
+    "auc": 0.7042384722869119
+  },
+  "test": {
+    "accuracy": 0.7722419928825622,
+    "precision_macro": 0.7710846479018456,
+    "recall_macro": 0.7685100081699346,
+    "f1_macro": 0.7694358974358975,
+    "recall_comminuted": 0.7265625,
+    "recall_simple": 0.8104575163398693,
+    "auc": 0.8561580882352942
+  },
+  "external": {
+    "accuracy": 0.4139072847682119,
+    "precision_macro": 0.5144503383940003,
+    "recall_macro": 0.5119842233009708,
+    "f1_macro": 0.4098632133275925,
+    "recall_comminuted": 0.78125,
+    "recall_simple": 0.24271844660194175,
+    "auc": 0.5769114077669903
+  }
+}
